@@ -1,0 +1,16 @@
+{
+  "name": "combo-bot",
+  "version": "1.0.0",
+  "description": "Discord bot que entrega configuraciones desde un TXT y las mueve a blacklist",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "deploy-commands": "node deploy-commands.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "dotenv": "^16.3.1"
+  }
+}
